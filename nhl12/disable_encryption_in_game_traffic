@@ -1,0 +1,11 @@
+Version: 1.2
+PPU-30a78cf73975963b536e02efd3f3e01ff6e3c8ab:
+  "Disable Encryption in Game Traffic":
+    Games:
+      "NHL 12":
+        BLES01357: [ 01.00 ]
+    Author: "Kaap0"
+    Notes: "Displays some logs in tty"
+    Patch Version: 1.0
+    Patch:
+      - [be32, 0x011a6b44, 0x38e00000] # Disable encryption game traffic
